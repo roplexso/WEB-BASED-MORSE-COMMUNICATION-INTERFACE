@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>EB – Morse Communication Interface</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main>
+        <h1>EB – Morse Communication Interface</h1>
+
+        <label for="textInput">Text Input</label>
+        <textarea id="textInput" placeholder="Type text here..."
+            aria-label="Text input for Morse translation"></textarea>
+
+        <label for="morseOutput">Morse Code</label>
+        <textarea id="morseOutput" readonly aria-label="Generated Morse code output"></textarea>
+
+        <div class="controls">
+            <button id="playBtn">▶ Play</button>
+            <button id="pauseBtn">⏸ Pause</button>
+            <label>
+                WPM
+                <input type="range" id="wpm" min="5" max="40" value="20" />
+            </label>
+        </div>
+
+        <div class="visualizer" aria-hidden="true">
+            <div id="signal"></div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
